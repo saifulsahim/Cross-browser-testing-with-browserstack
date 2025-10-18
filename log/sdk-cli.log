@@ -1817,3 +1817,640 @@
     at Stream.write (C:\snapshot\browserstack-binary\cli\dist\index.js)
     at Stream.ondata (node:internal/streams/legacy:20:31)
     at Stream.emit (node:events:517:28)
+2025-10-18T05:33:02.010Z CLI info [main]     Server listening on port: 5404
+2025-10-18T05:33:05.895Z CLI info     Config : {"userName":"saifulalamsahim_SE7NWC","accessKey":"vtycpahEMpyQmqAPzsgj","platforms":[{"os":"Windows","osVersion":"11","browserName":"Chrome","browserVersion":"139.0"},{"deviceName":"iPhone 13","osVersion":"15","browserName":"Chromium","deviceOrientation":"portrait"}],"browserstackLocal":true,"buildName":"browserstack-build-1","projectName":"BrowserStack Sample"}
+2025-10-18T05:33:06.072Z CLI info [testhub:module]  [saifulalamsahim_SE7NWC]   [990fa512-156e-4a29-a37a-99e90d14ce93]  Starting testhub from 17248:0
+2025-10-18T05:33:06.091Z CLI info  [saifulalamsahim_SE7NWC]   [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-18T05:33:07.716Z CLI info [testhub:module]  [saifulalamsahim_SE7NWC]   [990fa512-156e-4a29-a37a-99e90d14ce93]  startBuild: response=hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul
+2025-10-18T05:33:07.728Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-18T05:33:29.448Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2025-10-18T05:33:30.234Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2025-10-18T05:33:30.604Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2025-10-18T05:33:31.830Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2025-10-18T05:33:57.703Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'a5252b0b-d48a-4bff-8f5c-904aa454452b',
+    name: 'titleCheck',
+    body: {
+      lang: 'java',
+      code: 'public void Default.TestDemo.titleCheck() throws java.net.MalformedURLException'
+    },
+    identifier: 'titleCheck',
+    scope: 'Suite.Default.TestDemo',
+    scopes: [ 'Suite', 'Default.TestDemo' ],
+    file_name: 'src\\Default\\TestDemo.java',
+    vc_filepath: '',
+    location: 'src\\Default\\TestDemo.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-10-18T05:33:56.840Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Test-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 17248:0
+2025-10-18T05:33:57.750Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '8e8178ae-12cd-4e48-a446-9ac4cc61e87a',
+    name: 'titleCheckGoogle',
+    body: {
+      lang: 'java',
+      code: 'public void Default.TestDemo2.titleCheckGoogle() throws java.net.MalformedURLException'
+    },
+    identifier: 'titleCheckGoogle',
+    scope: 'Suite.Default.TestDemo2',
+    scopes: [ 'Suite', 'Default.TestDemo2' ],
+    file_name: 'src\\Default\\TestDemo2.java',
+    vc_filepath: '',
+    location: 'src\\Default\\TestDemo2.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-10-18T05:33:56.833Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'TestGoogle-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 17248:0
+2025-10-18T05:33:57.771Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '62cec226-f5d9-433b-84b7-4c59a37683f0',
+    name: 'titleCheckGoogle',
+    body: {
+      lang: 'java',
+      code: 'public void Default.TestDemo2.titleCheckGoogle() throws java.net.MalformedURLException'
+    },
+    identifier: 'titleCheckGoogle',
+    scope: 'Suite.Default.TestDemo2',
+    scopes: [ 'Suite', 'Default.TestDemo2' ],
+    file_name: 'src\\Default\\TestDemo2.java',
+    vc_filepath: '',
+    location: 'src\\Default\\TestDemo2.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-10-18T05:33:56.988Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'TestGoogle-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 17248:0
+2025-10-18T05:33:57.807Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'f4ac71c7-0264-454d-b29d-5f654409bd9c',
+    name: 'titleCheck',
+    body: {
+      lang: 'java',
+      code: 'public void Default.TestDemo.titleCheck() throws java.net.MalformedURLException'
+    },
+    identifier: 'titleCheck',
+    scope: 'Suite.Default.TestDemo',
+    scopes: [ 'Suite', 'Default.TestDemo' ],
+    file_name: 'src\\Default\\TestDemo.java',
+    vc_filepath: '',
+    location: 'src\\Default\\TestDemo.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-10-18T05:33:56.912Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Test-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 17248:0
+2025-10-18T05:33:58.086Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Processing batch event [
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: 'a5252b0b-d48a-4bff-8f5c-904aa454452b',
+      name: 'titleCheck',
+      body: [Object],
+      identifier: 'titleCheck',
+      scope: 'Suite.Default.TestDemo',
+      scopes: [Array],
+      file_name: 'src\\Default\\TestDemo.java',
+      vc_filepath: '',
+      location: 'src\\Default\\TestDemo.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-10-18T05:33:56.840Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '8e8178ae-12cd-4e48-a446-9ac4cc61e87a',
+      name: 'titleCheckGoogle',
+      body: [Object],
+      identifier: 'titleCheckGoogle',
+      scope: 'Suite.Default.TestDemo2',
+      scopes: [Array],
+      file_name: 'src\\Default\\TestDemo2.java',
+      vc_filepath: '',
+      location: 'src\\Default\\TestDemo2.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-10-18T05:33:56.833Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '62cec226-f5d9-433b-84b7-4c59a37683f0',
+      name: 'titleCheckGoogle',
+      body: [Object],
+      identifier: 'titleCheckGoogle',
+      scope: 'Suite.Default.TestDemo2',
+      scopes: [Array],
+      file_name: 'src\\Default\\TestDemo2.java',
+      vc_filepath: '',
+      location: 'src\\Default\\TestDemo2.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-10-18T05:33:56.988Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: 'f4ac71c7-0264-454d-b29d-5f654409bd9c',
+      name: 'titleCheck',
+      body: [Object],
+      identifier: 'titleCheck',
+      scope: 'Suite.Default.TestDemo',
+      scopes: [Array],
+      file_name: 'src\\Default\\TestDemo.java',
+      vc_filepath: '',
+      location: 'src\\Default\\TestDemo.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-10-18T05:33:56.912Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 17248:0
+2025-10-18T05:33:58.100Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-18T05:34:20.225Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  TestRunFinished: event={"test_failure_type":null,"test_rerun_name":"Test-0","test_result_at":"2025-10-18T11:34:18.185947500","test_scope":"Suite.Default.TestDemo","test_framework_name":"TestNG","test_tags":"","test_started_at":"2025-10-18T11:33:56.912191900","platform_index":0,"test_failure":null,"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","Default.TestDemo"],"test_code":"public void Default.TestDemo.titleCheck() throws java.net.MalformedURLException","test_id":"Test-0@0","test_uuid":"f4ac71c7-0264-454d-b29d-5f654409bd9c","test_ended_at":"2025-10-18T11:34:18.189754400","automate_session_name":"Test-00","test_session_name":"Default.TestDemo-titleCheck","custom_metadata":{},"test_failure_reason":null,"test_location":"src\\Default\\TestDemo.java","test_hooks_started":{},"test_file_path":"src\\Default\\TestDemo.java","test_result":"passed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"titleCheck","logs":[]}
+2025-10-18T05:34:20.230Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'f4ac71c7-0264-454d-b29d-5f654409bd9c',
+    name: 'titleCheck',
+    body: {
+      lang: 'java',
+      code: 'public void Default.TestDemo.titleCheck() throws java.net.MalformedURLException'
+    },
+    identifier: 'titleCheck',
+    scope: 'Suite.Default.TestDemo',
+    scopes: [ 'Suite', 'Default.TestDemo' ],
+    file_name: 'src\\Default\\TestDemo.java',
+    vc_filepath: '',
+    location: 'src\\Default\\TestDemo.java',
+    meta: {},
+    result: 'passed',
+    duration_in_ms: 21277,
+    started_at: '2025-10-18T05:33:56.912Z',
+    finished_at: '2025-10-18T05:34:18.189Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Test-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 17248:0
+2025-10-18T05:34:20.322Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: 'f4ac71c7-0264-454d-b29d-5f654409bd9c',
+      name: 'titleCheck',
+      body: [Object],
+      identifier: 'titleCheck',
+      scope: 'Suite.Default.TestDemo',
+      scopes: [Array],
+      file_name: 'src\\Default\\TestDemo.java',
+      vc_filepath: '',
+      location: 'src\\Default\\TestDemo.java',
+      meta: {},
+      result: 'passed',
+      duration_in_ms: 21277,
+      started_at: '2025-10-18T05:33:56.912Z',
+      finished_at: '2025-10-18T05:34:18.189Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 17248:0
+2025-10-18T05:34:20.325Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-18T05:34:25.500Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  TestRunFinished: event={"test_failure_type":null,"test_rerun_name":"Test-1","test_result_at":"2025-10-18T11:34:24.536374","test_scope":"Suite.Default.TestDemo","test_framework_name":"TestNG","test_tags":"","test_started_at":"2025-10-18T11:33:56.840187600","platform_index":0,"test_failure":null,"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","Default.TestDemo"],"test_code":"public void Default.TestDemo.titleCheck() throws java.net.MalformedURLException","test_id":"Test-1@1","test_uuid":"a5252b0b-d48a-4bff-8f5c-904aa454452b","test_ended_at":"2025-10-18T11:34:24.538337400","automate_session_name":"Test-11","test_session_name":"Default.TestDemo-titleCheck","custom_metadata":{},"test_failure_reason":null,"test_location":"src\\Default\\TestDemo.java","test_hooks_started":{},"test_file_path":"src\\Default\\TestDemo.java","test_result":"passed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"titleCheck","logs":[]}
+2025-10-18T05:34:25.503Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'a5252b0b-d48a-4bff-8f5c-904aa454452b',
+    name: 'titleCheck',
+    body: {
+      lang: 'java',
+      code: 'public void Default.TestDemo.titleCheck() throws java.net.MalformedURLException'
+    },
+    identifier: 'titleCheck',
+    scope: 'Suite.Default.TestDemo',
+    scopes: [ 'Suite', 'Default.TestDemo' ],
+    file_name: 'src\\Default\\TestDemo.java',
+    vc_filepath: '',
+    location: 'src\\Default\\TestDemo.java',
+    meta: {},
+    result: 'passed',
+    duration_in_ms: 27698,
+    started_at: '2025-10-18T05:33:56.840Z',
+    finished_at: '2025-10-18T05:34:24.538Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Test-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 17248:0
+2025-10-18T05:34:26.358Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: 'a5252b0b-d48a-4bff-8f5c-904aa454452b',
+      name: 'titleCheck',
+      body: [Object],
+      identifier: 'titleCheck',
+      scope: 'Suite.Default.TestDemo',
+      scopes: [Array],
+      file_name: 'src\\Default\\TestDemo.java',
+      vc_filepath: '',
+      location: 'src\\Default\\TestDemo.java',
+      meta: {},
+      result: 'passed',
+      duration_in_ms: 27698,
+      started_at: '2025-10-18T05:33:56.840Z',
+      finished_at: '2025-10-18T05:34:24.538Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 17248:0
+2025-10-18T05:34:26.361Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-18T05:34:28.515Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  TestRunFinished: event={"test_failure_type":null,"test_rerun_name":"TestGoogle-0","test_result_at":"2025-10-18T11:34:27.566689200","test_scope":"Suite.Default.TestDemo2","test_framework_name":"TestNG","test_tags":"","test_started_at":"2025-10-18T11:33:56.833185400","platform_index":0,"test_failure":null,"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","Default.TestDemo2"],"test_code":"public void Default.TestDemo2.titleCheckGoogle() throws java.net.MalformedURLException","test_id":"TestGoogle-0@0","test_uuid":"8e8178ae-12cd-4e48-a446-9ac4cc61e87a","test_ended_at":"2025-10-18T11:34:27.567693700","automate_session_name":"TestGoogle-00","test_session_name":"Default.TestDemo2-titleCheckGoogle","custom_metadata":{},"test_failure_reason":null,"test_location":"src\\Default\\TestDemo2.java","test_hooks_started":{},"test_file_path":"src\\Default\\TestDemo2.java","test_result":"passed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"titleCheckGoogle","logs":[]}
+2025-10-18T05:34:28.523Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '8e8178ae-12cd-4e48-a446-9ac4cc61e87a',
+    name: 'titleCheckGoogle',
+    body: {
+      lang: 'java',
+      code: 'public void Default.TestDemo2.titleCheckGoogle() throws java.net.MalformedURLException'
+    },
+    identifier: 'titleCheckGoogle',
+    scope: 'Suite.Default.TestDemo2',
+    scopes: [ 'Suite', 'Default.TestDemo2' ],
+    file_name: 'src\\Default\\TestDemo2.java',
+    vc_filepath: '',
+    location: 'src\\Default\\TestDemo2.java',
+    meta: {},
+    result: 'passed',
+    duration_in_ms: 30734,
+    started_at: '2025-10-18T05:33:56.833Z',
+    finished_at: '2025-10-18T05:34:27.567Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'TestGoogle-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 17248:0
+2025-10-18T05:34:30.378Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '8e8178ae-12cd-4e48-a446-9ac4cc61e87a',
+      name: 'titleCheckGoogle',
+      body: [Object],
+      identifier: 'titleCheckGoogle',
+      scope: 'Suite.Default.TestDemo2',
+      scopes: [Array],
+      file_name: 'src\\Default\\TestDemo2.java',
+      vc_filepath: '',
+      location: 'src\\Default\\TestDemo2.java',
+      meta: {},
+      result: 'passed',
+      duration_in_ms: 30734,
+      started_at: '2025-10-18T05:33:56.833Z',
+      finished_at: '2025-10-18T05:34:27.567Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 17248:0
+2025-10-18T05:34:30.380Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-18T05:34:31.554Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  TestRunFinished: event={"test_failure_type":null,"test_rerun_name":"TestGoogle-1","test_result_at":"2025-10-18T11:34:30.558122300","test_scope":"Suite.Default.TestDemo2","test_framework_name":"TestNG","test_tags":"","test_started_at":"2025-10-18T11:33:56.988177300","platform_index":0,"test_failure":null,"test_framework_version":"7.11.0","test_logs":[],"test_scopes":["Suite","Default.TestDemo2"],"test_code":"public void Default.TestDemo2.titleCheckGoogle() throws java.net.MalformedURLException","test_id":"TestGoogle-1@1","test_uuid":"62cec226-f5d9-433b-84b7-4c59a37683f0","test_ended_at":"2025-10-18T11:34:30.560173900","automate_session_name":"TestGoogle-11","test_session_name":"Default.TestDemo2-titleCheckGoogle","custom_metadata":{},"test_failure_reason":null,"test_location":"src\\Default\\TestDemo2.java","test_hooks_started":{},"test_file_path":"src\\Default\\TestDemo2.java","test_result":"passed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"titleCheckGoogle","logs":[]}
+2025-10-18T05:34:31.556Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '62cec226-f5d9-433b-84b7-4c59a37683f0',
+    name: 'titleCheckGoogle',
+    body: {
+      lang: 'java',
+      code: 'public void Default.TestDemo2.titleCheckGoogle() throws java.net.MalformedURLException'
+    },
+    identifier: 'titleCheckGoogle',
+    scope: 'Suite.Default.TestDemo2',
+    scopes: [ 'Suite', 'Default.TestDemo2' ],
+    file_name: 'src\\Default\\TestDemo2.java',
+    vc_filepath: '',
+    location: 'src\\Default\\TestDemo2.java',
+    meta: {},
+    result: 'passed',
+    duration_in_ms: 33572,
+    started_at: '2025-10-18T05:33:56.988Z',
+    finished_at: '2025-10-18T05:34:30.560Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'TestGoogle-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 17248:0
+2025-10-18T05:34:32.394Z CLI info [testhub:request-queue-handler]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '62cec226-f5d9-433b-84b7-4c59a37683f0',
+      name: 'titleCheckGoogle',
+      body: [Object],
+      identifier: 'titleCheckGoogle',
+      scope: 'Suite.Default.TestDemo2',
+      scopes: [Array],
+      file_name: 'src\\Default\\TestDemo2.java',
+      vc_filepath: '',
+      location: 'src\\Default\\TestDemo2.java',
+      meta: {},
+      result: 'passed',
+      duration_in_ms: 33572,
+      started_at: '2025-10-18T05:33:56.988Z',
+      finished_at: '2025-10-18T05:34:30.560Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 17248:0
+2025-10-18T05:34:32.406Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-18T05:34:33.467Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-18T05:34:34.454Z CLI info [testhub:module]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  stopBuild: hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul request={"finished_at":"2025-10-18T05:34:32.335Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2025-10-18T05:34:34.458Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-18T05:34:34.472Z CLI info [TEST REPORTING AND ANALYTICS:module]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Visit https://automation.browserstack.com/builds/hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul to view build report, insights, and many more debugging information all at one place!
+2025-10-18T05:34:34.493Z CLI info [main]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Upgrade available: Please update from beta to the latest stable version.
+2025-10-18T05:34:34.494Z CLI error [main]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  error: Error: spawn wmic.exe ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:284:19)
+    at onErrorNT (node:internal/child_process:477:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-18T05:34:34.498Z CLI info [main]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Received graceful signal termination, performing cleanup
+2025-10-18T05:34:34.501Z CLI info [main]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Upgrade available: Please update from beta to the latest stable version.
+2025-10-18T05:34:34.502Z CLI error [main]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  error: TypeError: Cannot read properties of undefined (reading 'map')
+    at Stream.<anonymous> (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at Stream.emit (node:events:517:28)
+    at Stream.emit (node:domain:489:12)
+    at Stream._0x1f52e5 (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at Stream.emit (node:events:529:35)
+    at Stream.emit (node:domain:489:12)
+    at _0x2217e0 (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at Stream.write (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at Stream.ondata (node:internal/streams/legacy:20:31)
+    at Stream.emit (node:events:517:28)
+2025-10-18T05:34:34.835Z CLI info  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-18T05:34:35.766Z CLI error [core:http]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Failed queued request: PUT api/v2/builds/hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul/stop Response code 401 (Unauthorized)
+2025-10-18T05:34:35.767Z CLI error [testhub:module]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  stopBuild: request={"finished_at":"2025-10-18T05:34:34.503Z","finished_metadata":[],"custom_metadata":null} error=HTTPError: Response code 401 (Unauthorized)
+    at _0x21b969.<anonymous> (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-10-18T05:34:35.767Z CLI error  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  error invoking callback for eventName: {"name":"HTTPError","code":"ERR_NON_2XX_3XX_RESPONSE","timings":{"start":1760765674846,"socket":1760765674849,"lookup":1760765674850,"connect":1760765675153,"secureConnect":1760765675458,"upload":1760765675459,"response":1760765675757,"end":1760765675758,"phases":{"wait":3,"dns":1,"tcp":303,"tls":305,"request":1,"firstByte":298,"download":1,"total":912}}}
+2025-10-18T05:34:35.768Z CLI error  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  HTTPError: Response code 401 (Unauthorized)
+    at _0x21b969.<anonymous> (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-10-18T05:34:35.783Z CLI info [main]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Upgrade available: Please update from beta to the latest stable version.
+2025-10-18T05:34:35.784Z CLI error [main]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  error: Error: spawn wmic.exe ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:284:19)
+    at onErrorNT (node:internal/child_process:477:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-18T05:34:35.789Z CLI info [main]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  Upgrade available: Please update from beta to the latest stable version.
+2025-10-18T05:34:35.790Z CLI error [main]  [saifulalamsahim_SE7NWC]  [hqjaxu3fiwfpm4q3yiuzruuqy37ar14igsjodeul]  [990fa512-156e-4a29-a37a-99e90d14ce93]  error: TypeError: Cannot read properties of undefined (reading 'map')
+    at Stream.<anonymous> (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at Stream.emit (node:events:517:28)
+    at Stream.emit (node:domain:489:12)
+    at Stream._0x1f52e5 (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at Stream.emit (node:events:529:35)
+    at Stream.emit (node:domain:489:12)
+    at _0x2217e0 (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at Stream.write (C:\snapshot\browserstack-binary\cli\dist\index.js)
+    at Stream.ondata (node:internal/streams/legacy:20:31)
+    at Stream.emit (node:events:517:28)
