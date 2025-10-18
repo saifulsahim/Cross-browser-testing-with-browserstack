@@ -1,0 +1,267 @@
+[
+    {
+        "duration": 5955.579400002956,
+        "eventName": "sdk:cli:start",
+        "startTime": 232032415.0841,
+        "success": true,
+        "worker": 1,
+        "failure": null,
+        "details": null,
+        "entryType": "measure",
+        "platform": 0,
+        "command": null,
+        "testName": null,
+        "hookType": "",
+        "cli": true
+    },
+    {
+        "name": "sdk:testhub",
+        "entryType": "measure",
+        "startTime": 3103.411100000143,
+        "duration": 979.5435999929905,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 25380
+    },
+    {
+        "name": "sdk:percy",
+        "entryType": "measure",
+        "startTime": 4090.195600003004,
+        "duration": 1.0438999831676483,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 25380
+    },
+    {
+        "name": "sdk:proxy-setup",
+        "entryType": "measure",
+        "startTime": 4092.0063000023365,
+        "duration": 0.28139999508857727,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 25380
+    },
+    {
+        "name": "sdk:automate:local",
+        "entryType": "measure",
+        "startTime": 4091.453299999237,
+        "duration": 30211.024100005627,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 25380
+    },
+    {
+        "name": "sdk:automate:hub-management",
+        "entryType": "measure",
+        "startTime": 35138.6033000052,
+        "duration": 1269.2907999753952,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 25380
+    },
+    {
+        "name": "sdk:testhub",
+        "entryType": "measure",
+        "startTime": 5663.0348000228405,
+        "duration": 1816.7536999881268,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 5284
+    },
+    {
+        "name": "sdk:percy",
+        "entryType": "measure",
+        "startTime": 7496.364000022411,
+        "duration": 2.0476000010967255,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 5284
+    },
+    {
+        "name": "sdk:proxy-setup",
+        "entryType": "measure",
+        "startTime": 7499.770700007677,
+        "duration": 0.11039999127388,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 5284
+    },
+    {
+        "name": "sdk:automate:local",
+        "entryType": "measure",
+        "startTime": 7498.799800008535,
+        "duration": 18120.259999990463,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 5284
+    },
+    {
+        "name": "sdk:automate:hub-management",
+        "entryType": "measure",
+        "startTime": 26148.044200003147,
+        "duration": 1168.918799996376,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 5284
+    },
+    {
+        "name": "sdk:testhub",
+        "entryType": "measure",
+        "startTime": 3066.2167000174522,
+        "duration": 1716.7299999892712,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 23148
+    },
+    {
+        "name": "sdk:percy",
+        "entryType": "measure",
+        "startTime": 4806.321400016546,
+        "duration": 3.550700008869171,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 23148
+    },
+    {
+        "name": "sdk:proxy-setup",
+        "entryType": "measure",
+        "startTime": 4812.683100014925,
+        "duration": 0.17419999837875366,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 23148
+    },
+    {
+        "name": "sdk:automate:local",
+        "entryType": "measure",
+        "startTime": 4810.498700022697,
+        "duration": 26911.17699998617,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 23148
+    },
+    {
+        "name": "sdk:automate:hub-management",
+        "entryType": "measure",
+        "startTime": 32226.577100008726,
+        "duration": 1042.2246000170708,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 23148
+    },
+    {
+        "name": "sdk:testhub",
+        "entryType": "measure",
+        "startTime": 2876.76369997859,
+        "duration": 1182.5177000164986,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 20700
+    },
+    {
+        "name": "sdk:percy",
+        "entryType": "measure",
+        "startTime": 4064.504500001669,
+        "duration": 0.674699991941452,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 20700
+    },
+    {
+        "name": "sdk:proxy-setup",
+        "entryType": "measure",
+        "startTime": 4065.65340000391,
+        "duration": 0.0372999906539917,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 20700
+    },
+    {
+        "name": "sdk:automate:local",
+        "entryType": "measure",
+        "startTime": 4065.313699990511,
+        "duration": 9153.801800012589,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 20700
+    },
+    {
+        "name": "sdk:automate:hub-management",
+        "entryType": "measure",
+        "startTime": 13332.564099997282,
+        "duration": 1079.775099992752,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 20700
+    },
+    {
+        "name": "sdk:testhub",
+        "entryType": "measure",
+        "startTime": 10559.21360000968,
+        "duration": 1643.9359999895096,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 17248
+    },
+    {
+        "name": "sdk:percy",
+        "entryType": "measure",
+        "startTime": 12227.103300005198,
+        "duration": 5.106799989938736,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 17248
+    },
+    {
+        "name": "sdk:proxy-setup",
+        "entryType": "measure",
+        "startTime": 12235.886999994516,
+        "duration": 0.29500001668930054,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 17248
+    },
+    {
+        "name": "sdk:automate:local",
+        "entryType": "measure",
+        "startTime": 12233.564300000668,
+        "duration": 21189.678200006485,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 17248
+    },
+    {
+        "name": "sdk:automate:hub-management",
+        "entryType": "measure",
+        "startTime": 33929.536199986935,
+        "duration": 1168.9195000231266,
+        "detail": null,
+        "success": true,
+        "failure": null,
+        "worker": 17248
+    }
+]

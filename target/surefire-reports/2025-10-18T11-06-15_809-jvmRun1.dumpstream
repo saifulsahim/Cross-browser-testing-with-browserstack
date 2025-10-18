@@ -1,0 +1,7 @@
+# Created at 2025-10-18T11:06:23.469
+Corrupted STDOUT by directly writing to native stream in forked JVM 1. Stream '[[1;34mINFO[0;39m] SDK run started with id: 656a3ad6-dd3a-46b3-9e8b-7bf1f56ee507'.
+
+# Created at 2025-10-18T11:07:17.957
+
+Two tests in the same suite [Suite] cannot have the same name: Test
+

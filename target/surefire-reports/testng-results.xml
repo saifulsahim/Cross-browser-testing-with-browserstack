@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-18T11:33:55 GMT+06:00" name="Suite" finished-at="2025-10-18T11:34:31 GMT+06:00" duration-ms="35946">
+    <groups>
+    </groups>
+    <test started-at="2025-10-18T11:33:55 GMT+06:00" name="Test-0" finished-at="2025-10-18T11:34:20 GMT+06:00" duration-ms="24625">
+      <class name="Default.TestDemo">
+        <test-method signature="titleCheck()[pri:0, instance:Default.TestDemo@52f57666]" started-at="2025-10-18T11:33:56 GMT+06:00" name="titleCheck" finished-at="2025-10-18T11:34:18 GMT+06:00" duration-ms="21763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleCheck -->
+      </class> <!-- Default.TestDemo -->
+    </test> <!-- Test-0 -->
+    <test started-at="2025-10-18T11:33:55 GMT+06:00" name="Test-1" finished-at="2025-10-18T11:34:25 GMT+06:00" duration-ms="29898">
+      <class name="Default.TestDemo">
+        <test-method signature="titleCheck()[pri:0, instance:Default.TestDemo@1b1c538d]" started-at="2025-10-18T11:33:56 GMT+06:00" name="titleCheck" finished-at="2025-10-18T11:34:24 GMT+06:00" duration-ms="28125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleCheck -->
+      </class> <!-- Default.TestDemo -->
+    </test> <!-- Test-1 -->
+    <test started-at="2025-10-18T11:33:55 GMT+06:00" name="TestGoogle-0" finished-at="2025-10-18T11:34:28 GMT+06:00" duration-ms="32908">
+      <class name="Default.TestDemo2">
+        <test-method signature="titleCheckGoogle()[pri:0, instance:Default.TestDemo2@6cbd0674]" started-at="2025-10-18T11:33:56 GMT+06:00" name="titleCheckGoogle" finished-at="2025-10-18T11:34:27 GMT+06:00" duration-ms="31156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleCheckGoogle -->
+      </class> <!-- Default.TestDemo2 -->
+    </test> <!-- TestGoogle-0 -->
+    <test started-at="2025-10-18T11:33:55 GMT+06:00" name="TestGoogle-1" finished-at="2025-10-18T11:34:31 GMT+06:00" duration-ms="35942">
+      <class name="Default.TestDemo2">
+        <test-method signature="titleCheckGoogle()[pri:0, instance:Default.TestDemo2@29a98d9f]" started-at="2025-10-18T11:33:56 GMT+06:00" name="titleCheckGoogle" finished-at="2025-10-18T11:34:30 GMT+06:00" duration-ms="34132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleCheckGoogle -->
+      </class> <!-- Default.TestDemo2 -->
+    </test> <!-- TestGoogle-1 -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,3 @@
+# Created at 2025-10-18T11:26:41.498
+Corrupted STDOUT by directly writing to native stream in forked JVM 1. Stream '[[1;34mINFO[0;39m] SDK run started with id: 50601438-75ad-4a3c-a387-67f0e91ba805'.
+
